@@ -1,0 +1,22 @@
+{
+  "health": {
+    "status": "ok",
+    "text_vectors": 314,
+    "image_vectors": 45
+  },
+  "chat": {
+    "thread_id": "api-test",
+    "answer": "Thursday 10 December 2026, 16:52:57 EET (+0200)",
+    "tools": [
+      {
+        "name": "get_time",
+        "args": {
+          "timezone": "Africa/Cairo"
+        },
+        "id": "734ee67c-0cb8-4423-b7ff-d967b8918d34",
+        "type": "tool_call"
+      }
+    ],
+    "images": []
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "query": "Discord developer portal activity URL mappings settings screenshot",
+  "results": [
+    {
+      "image": "images/activities/supported-platforms.png",
+      "sources": [
+        "developers/activities/development-guides/mobile.mdx"
+      ],
+      "similarity": 0.36948662996292114
+    },
+    {
+      "image": "images/activities/default_orientation_lock_state.png",
+      "sources": [
+        "developers/activities/development-guides/layout.mdx"
+      ],
+      "similarity": 0.3652021884918213
+    },
+    {
+      "image": "images/activities/enable-activities.png",
+      "sources": [
+        "developers/activities/building-an-activity.mdx"
+      ],
+      "similarity": 0.3564903140068054
+    }
+  ],
+  "indexed_images": 45,
+  "unresolved": [
+    [
+      "developers/activities/building-an-activity.mdx",
+      "/rocket.png"
+    ],
+    [
+      "developers/activities/building-an-activity.mdx",
+      "https://cdn.discordapp.com/icons/${currentGuild.id}/${currentGuild.icon}.webp"
+    ],
+    [
+      "developers/activities/building-an-activity.mdx",
+      "rocket.png"
+    ],
+    [
+      "developers/activities/development-guides/multiplayer-experience.mdx",
+      "https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.png"
+    ],
+    [
+      "developers/activities/development-guides/multiplayer-experience.mdx",
+      "https://cdn.discordapp.com/guilds/${discordSdk.guildId}/users/${user.id}/avatars/${guildsMembersRead.avatar}.png"
+    ],
+    [
+      "developers/activities/development-guides/networking.mdx",
+      "/foo/bar.jpg"
+    ],
+    [
+      "developers/activities/development-guides/networking.mdx",
+      "https://12345678.discordsays.com/foo/bar.jpg"
+    ],
+    [
+      "developers/activities/development-guides/user-actions.mdx",
+      "example.gif"
+    ],
+    [
+      "developers/activities/development-guides/user-actions.mdx",
+      "https://i.imgur.com/vaSWuKr.gif"
+    ]
+  ],
+  "failed": []
+}
